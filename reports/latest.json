@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-16T20:52:28.759Z",
-  "checkedDate": "2026-11-16",
+  "checkedAt": "2026-11-23T22:29:56.856Z",
+  "checkedDate": "2026-11-23",
   "status": "partial_bounded_scan",
   "coverage": [
     {
@@ -9,20 +9,12 @@
       "productType": "any",
       "query": "inlead.digital",
       "status": "partial_pilot",
-      "scannedIds": 38,
-      "searchDestinationIds": 5,
+      "scannedIds": 33,
+      "searchDestinationIds": 7,
       "destinationIds": 0,
       "reviewedSummaries": 3,
       "reviewedAdvertisers": 3,
       "advertiserScans": [
-        {
-          "pageId": "61562117230538",
-          "advertiser": "Nidi Conte",
-          "libraryPageId": "357554284112461",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=357554284112461",
-          "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=357554284112461; page-tail=Se ha producido un error :("
-        },
         {
           "pageId": "61571436922998",
           "advertiser": "Pincei Viagens",
@@ -32,12 +24,20 @@
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=515664544963650; page-tail=Se ha producido un error :("
         },
         {
-          "pageId": "61566927795304",
-          "advertiser": "Jeff. O Editor",
-          "libraryPageId": "440761149123673",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=440761149123673",
+          "pageId": "61562117230538",
+          "advertiser": "Nidi Conte",
+          "libraryPageId": "357554284112461",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=357554284112461",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=440761149123673; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=357554284112461; page-tail=Se ha producido un error :("
+        },
+        {
+          "pageId": "61578976436404",
+          "advertiser": "Juliana Sato",
+          "libraryPageId": "765543446636932",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=765543446636932",
+          "reachedBottom": false,
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=765543446636932; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -49,8 +49,8 @@
       "productType": "any",
       "query": "impultienda",
       "status": "partial_pilot",
-      "scannedIds": 54,
-      "searchDestinationIds": 45,
+      "scannedIds": 56,
+      "searchDestinationIds": 53,
       "destinationIds": 0,
       "reviewedSummaries": 3,
       "reviewedAdvertisers": 3,
@@ -64,20 +64,20 @@
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1266069516596523; page-tail=Se ha producido un error :("
         },
         {
-          "pageId": "61579797894834",
-          "advertiser": "Alivio En Cada Plato",
-          "libraryPageId": "757330437463874",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=757330437463874",
+          "pageId": "61594300596827",
+          "advertiser": "Claudia Fernandez",
+          "libraryPageId": "1308405115692082",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1308405115692082",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=757330437463874; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1308405115692082; page-tail=Se ha producido un error :("
         },
         {
-          "pageId": "61593522823892",
-          "advertiser": "Geriactiva",
-          "libraryPageId": "1259324537268785",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1259324537268785",
+          "pageId": "61577585528896",
+          "advertiser": "Sporty Woman Tribunales",
+          "libraryPageId": "748271198358582",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=748271198358582",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1259324537268785; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=748271198358582; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -89,8 +89,8 @@
       "productType": "any",
       "query": "systeme.io",
       "status": "partial_pilot",
-      "scannedIds": 25,
-      "searchDestinationIds": 20,
+      "scannedIds": 27,
+      "searchDestinationIds": 18,
       "destinationIds": 0,
       "reviewedSummaries": 3,
       "reviewedAdvertisers": 3,
@@ -104,20 +104,20 @@
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=106165538721788; page-tail=Se ha producido un error :("
         },
         {
-          "pageId": "61596500721451",
-          "advertiser": "Real ve flex",
-          "libraryPageId": "1406176152578665",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1406176152578665",
+          "pageId": "61594236643026",
+          "advertiser": "Blancosport",
+          "libraryPageId": "1305579232640648",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1305579232640648",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1406176152578665; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1305579232640648; page-tail=Se ha producido un error :("
         },
         {
-          "pageId": "61595140781130",
-          "advertiser": "Alpha Pips",
-          "libraryPageId": "1445026642019567",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1445026642019567",
+          "pageId": "61595230651766",
+          "advertiser": "UNI World Firm",
+          "libraryPageId": "1434503489737172",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1434503489737172",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1445026642019567; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1434503489737172; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -129,27 +129,19 @@
       "productType": "any",
       "query": "systeme.io",
       "status": "partial_pilot",
-      "scannedIds": 23,
-      "searchDestinationIds": 18,
+      "scannedIds": 21,
+      "searchDestinationIds": 12,
       "destinationIds": 0,
-      "reviewedSummaries": 3,
+      "reviewedSummaries": 1,
       "reviewedAdvertisers": 3,
       "advertiserScans": [
         {
-          "pageId": "61596500721451",
-          "advertiser": "Real ve flex",
-          "libraryPageId": "1406176152578665",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1406176152578665",
+          "pageId": "100080714194961",
+          "advertiser": "denize.beauty",
+          "libraryPageId": "106165538721788",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=106165538721788",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1406176152578665; page-tail=Se ha producido un error :("
-        },
-        {
-          "pageId": "61589652092429",
-          "advertiser": "WalkFit Paso a Paso",
-          "libraryPageId": "1107426902454246",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1107426902454246",
-          "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1107426902454246; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=106165538721788; page-tail=Se ha producido un error :("
         },
         {
           "pageId": "61594485283521",
@@ -158,6 +150,14 @@
           "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1264713716735367",
           "reachedBottom": false,
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1264713716735367; page-tail=Se ha producido un error :("
+        },
+        {
+          "pageId": "61590168056913",
+          "advertiser": "Primeros Bocados",
+          "libraryPageId": "1178446925355765",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1178446925355765",
+          "reachedBottom": false,
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1178446925355765; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -169,20 +169,12 @@
       "productType": "any",
       "query": "lovable.app",
       "status": "partial_pilot",
-      "scannedIds": 28,
-      "searchDestinationIds": 22,
+      "scannedIds": 29,
+      "searchDestinationIds": 15,
       "destinationIds": 0,
-      "reviewedSummaries": 1,
+      "reviewedSummaries": 3,
       "reviewedAdvertisers": 3,
       "advertiserScans": [
-        {
-          "pageId": "61583989614235",
-          "advertiser": "Wellness Research Daily",
-          "libraryPageId": "873489889182447",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=873489889182447",
-          "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=873489889182447; page-tail=Se ha producido un error :("
-        },
         {
           "pageId": "61588393709581",
           "advertiser": "Rachel Torres - Career Tech Editor",
@@ -192,12 +184,20 @@
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1007510989109535; page-tail=Se ha producido un error :("
         },
         {
-          "pageId": "61590299223712",
-          "advertiser": "Pack Desenos Arte Mural",
-          "libraryPageId": "1170502632807827",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1170502632807827",
+          "pageId": "61592275884250",
+          "advertiser": "NeuroPlay",
+          "libraryPageId": "1228399363688780",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1228399363688780",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1170502632807827; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1228399363688780; page-tail=Se ha producido un error :("
+        },
+        {
+          "pageId": "61592934544473",
+          "advertiser": "Trade Chart Signals",
+          "libraryPageId": "1279219168603359",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1279219168603359",
+          "reachedBottom": false,
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1279219168603359; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -210,7 +210,7 @@
       "query": "lovable.app",
       "status": "partial_pilot",
       "scannedIds": 33,
-      "searchDestinationIds": 9,
+      "searchDestinationIds": 12,
       "destinationIds": 0,
       "reviewedSummaries": 3,
       "reviewedAdvertisers": 3,
@@ -250,18 +250,18 @@
       "query": "inlead.digital",
       "status": "partial_pilot",
       "scannedIds": 31,
-      "searchDestinationIds": 13,
+      "searchDestinationIds": 25,
       "destinationIds": 0,
       "reviewedSummaries": 2,
-      "reviewedAdvertisers": 2,
+      "reviewedAdvertisers": 3,
       "advertiserScans": [
         {
-          "pageId": "61593335495437",
-          "advertiser": "Gabriela Marianovich - Especialista en Lipedema",
-          "libraryPageId": "1291108444087718",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1291108444087718",
+          "pageId": "61595007006392",
+          "advertiser": "Shape 3D Breno Aceti",
+          "libraryPageId": "1438493532672565",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1438493532672565",
           "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1291108444087718; page-tail=Se ha producido un error :("
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1438493532672565; page-tail=Se ha producido un error :("
         },
         {
           "pageId": "61594475391666",
@@ -270,6 +270,14 @@
           "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=1335209713006490",
           "reachedBottom": false,
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1335209713006490; page-tail=Se ha producido un error :("
+        },
+        {
+          "pageId": "61570186037935",
+          "advertiser": "Cursos Online",
+          "libraryPageId": "104535128375577",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&media_type=all&search_type=page&view_all_page_id=104535128375577",
+          "reachedBottom": false,
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=104535128375577; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -288,14 +296,6 @@
       "reviewedAdvertisers": 3,
       "advertiserScans": [
         {
-          "pageId": "61593522823892",
-          "advertiser": "Geriactiva",
-          "libraryPageId": "1259324537268785",
-          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1259324537268785",
-          "reachedBottom": false,
-          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1259324537268785; page-tail=Se ha producido un error :("
-        },
-        {
           "pageId": "61581462118324",
           "advertiser": "Mis Finanzas Organizadas",
           "libraryPageId": "822710317589205",
@@ -310,6 +310,14 @@
           "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1187693011097208",
           "reachedBottom": false,
           "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1187693011097208; page-tail=Se ha producido un error :("
+        },
+        {
+          "pageId": "61584091253415",
+          "advertiser": "Ceramicaemprendedor",
+          "libraryPageId": "860004577196412",
+          "library": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=860004577196412",
+          "reachedBottom": false,
+          "error": "TimeoutError: locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n  - waiting for getByText(/Identificador de la biblioteca|Libra; url=https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=860004577196412; page-tail=Se ha producido un error :("
         }
       ],
       "scope": "primer bloque visible, hasta tres resúmenes y tres bibliotecas de anunciantes",
@@ -317,72 +325,7 @@
     }
   ],
   "offers": [],
-  "candidates": [
-    {
-      "advertiser": "Geriactiva",
-      "pageId": "61593522823892",
-      "landingUrl": "https://geriactiva.impultienda.ar/",
-      "adIds": [
-        "1125258513218711",
-        "1132825509218122",
-        "1095644926310921",
-        "1261581522776045",
-        "29398560996413276",
-        "1795175035065892",
-        "1068062996199390",
-        "2113848359251944",
-        "1082227024709542",
-        "1804460000904645"
-      ],
-      "count": 10,
-      "market": "BR",
-      "niche": "salud",
-      "productType": "ebook",
-      "libraryPageId": "1259324537268785",
-      "status": "pending_advertiser_library",
-      "evidenceSource": "search_results",
-      "landing": {
-        "status": "sales_page",
-        "finalUrl": "https://geriactiva.impultienda.ar/",
-        "niche": "salud",
-        "headline": "Dejá de improvisar tus sesiones con adultos mayores",
-        "price": "US$ 17",
-        "purchaseAction": "Quiero el kit",
-        "checkoutUrl": "https://geriactiva.impultienda.ar/checkout",
-        "productType": "ebook"
-      },
-      "search": "impultienda"
-    },
-    {
-      "advertiser": "Geriactiva",
-      "pageId": "61593522823892",
-      "landingUrl": "https://geriactiva.impultienda.ar/",
-      "adIds": [
-        "1125258513218711",
-        "1132825509218122",
-        "1095644926310921",
-        "1261581522776045"
-      ],
-      "count": 4,
-      "market": "AR",
-      "niche": "salud",
-      "productType": "ebook",
-      "libraryPageId": "1259324537268785",
-      "status": "pending_advertiser_library",
-      "evidenceSource": "search_results",
-      "landing": {
-        "status": "sales_page",
-        "finalUrl": "https://geriactiva.impultienda.ar/",
-        "niche": "salud",
-        "headline": "Dejá de improvisar tus sesiones con adultos mayores",
-        "price": "US$ 17",
-        "purchaseAction": "Quiero el kit",
-        "checkoutUrl": "https://geriactiva.impultienda.ar/checkout",
-        "productType": "ebook"
-      },
-      "search": "impultienda"
-    }
-  ],
+  "candidates": [],
   "count": 0,
   "totalSearches": 8,
   "executedSearches": 8
